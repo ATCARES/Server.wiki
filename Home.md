@@ -1,4 +1,3 @@
-## Configuración Inicial de Servidor
-### Crear llaves SSH
+### Configuración Inicial de Servidor
 [Como accesar servidor empleando llaves SSH](http://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/using-ssh-keys)
 
