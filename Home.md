@@ -1,4 +1,4 @@
 ## Configuración Inicial de Servidor
 ### Crear llaves SSH
-ssh -keygen -t dsa
+[Como accesar servidor empleando llaves SSH](http://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/using-ssh-keys)
 
