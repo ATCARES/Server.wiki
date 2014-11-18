@@ -9,6 +9,8 @@
 
 [Instalando MariaDB](https://www.linode.com/docs/databases/mariadb/mariadb-setup-debian7)
 
+[MySQL y phpMyAdmin](https://www.linode.com/docs/databases/mysql/managing-mysql-with-phpmyadmin-on-debian-7-wheezy)
+
 [Instalando phpmyadmin](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-debian-7)
 
 
