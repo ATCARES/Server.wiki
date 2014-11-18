@@ -5,6 +5,8 @@
 
 [Instalación de LAMP en Debian](https://wiki.debian.org/LaMp#Installation)
 
+[Instalación LAPM](http://www.unixmen.com/install-lamp-server-apache-mysql-mariadb-php-ubuntu-14-1014-0413-10/)
+
 [Instalando MariaDB](https://www.linode.com/docs/databases/mariadb/mariadb-setup-debian7)
 
 [Instalando phpmyadmin](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-debian-7)
