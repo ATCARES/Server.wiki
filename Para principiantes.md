@@ -3,6 +3,8 @@
 
 [Crear usuario administrador](http://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/disabling-ssh-logins-for-root)
 
+[Instalación de LAMP en Debian](https://wiki.debian.org/LaMp#Installation)
+
 [Instalando MariaDB](https://www.linode.com/docs/databases/mariadb/mariadb-setup-debian7)
 
 [Instalando phpmyadmin](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-debian-7)
