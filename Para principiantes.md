@@ -3,5 +3,7 @@
 
 [Crear usuario administrador](http://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/disabling-ssh-logins-for-root)
 
+[Instando phpmyadmin](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-debian-7)
+
 
 
