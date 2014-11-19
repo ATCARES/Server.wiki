@@ -11,6 +11,8 @@
 
 [MySQL y phpMyAdmin](https://www.linode.com/docs/databases/mysql/managing-mysql-with-phpmyadmin-on-debian-7-wheezy)
 
+[Configuración htaccess](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-12-04)
+
 [phpMyAdmin seguro](https://tutorials.getclouder.com/install-secure-phpmyadmin/)
 
 [Instalando phpmyadmin](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-debian-7)
