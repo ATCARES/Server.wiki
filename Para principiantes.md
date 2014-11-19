@@ -13,6 +13,8 @@
 
 [Configuración htaccess](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-12-04)
 
+[Instalar Alternative PHP Cache (APC)](https://www.digitalocean.com/community/tutorials/how-to-install-alternative-php-cache-apc-on-a-cloud-server-running-ubuntu-12-04)
+
 [Configuracion htaccess en video](https://www.youtube.com/watch?v=zh7OpqXhAMU)
 
 [phpMyAdmin seguro](https://tutorials.getclouder.com/install-secure-phpmyadmin/)
