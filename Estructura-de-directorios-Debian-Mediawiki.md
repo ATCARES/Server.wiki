@@ -1,8 +1,8 @@
 Después de haber instalado el paquete de mediawiki, encontramos la siguiente estructura de directorios:
 
-* _/etc/mediawiki_ contiene los archivos de configuración de mediawiki
-** apache.conf
-** cherokee.conf
-* _/usr/share/doc/mediawiki_ archivos de documentación
-* _/usr/share/mediawiki_ contiene el código fuente, se accesa vía enlaces _/var/lib/mediawiki_
-* _/var/lib/mediawiki_ corresponde al sitio e incluye enlaces a los archivos de configuracion _/etc/mediawiki_
+# _/etc/mediawiki_ contiene los archivos de configuración de mediawiki
+## apache.conf
+## cherokee.conf
+# _/usr/share/doc/mediawiki_ archivos de documentación
+# _/usr/share/mediawiki_ contiene el código fuente, se accesa vía enlaces _/var/lib/mediawiki_
+# _/var/lib/mediawiki_ corresponde al sitio e incluye enlaces a los archivos de configuracion _/etc/mediawiki_
