@@ -1,4 +1,4 @@
-## Instalación de Composer en LINUX
+## [Instalación de Composer](https://getcomposer.org/doc/00-intro.md#installation-nix)
 
 curl -s http://getcomposer.org/installer | php
 
