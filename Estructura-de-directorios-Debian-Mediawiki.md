@@ -4,3 +4,4 @@ Después de haber instalado el paquete de mediawiki, encontramos la siguiente es
 * _/usr/share/doc/mediawiki_ archivos de documentación
 * _/usr/share/mediawiki_ contiene el código fuente, se accesa vía enlaces _/var/lib/mediawiki_
 * _/var/lib/mediawiki_ corresponde al sitio e incluye enlaces a los archivos de configuracion _/etc/mediawiki_
+*_/usr/share/mediawikifarm_ contiene el código fuente, se accesa vía enlaces en _/var/lib/mediawiki_
