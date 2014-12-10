@@ -8,3 +8,12 @@ sudo mv composer.phar /usr/local/bin/composer
 Agregar en .bashrc el alias permanentemente
 
 alias composer='/usr/local/bin/composer/composer.phar'
+
+Se instalan extensiones empleando usuario _root_, se configuran las siguientes direcciones en el archivo _composer.json_:
+
+_"vendor-dir":"/usr/share/mediawikifarm/vendor"_
+
+_"installer-paths": {_
+_"/extensions/{$name}":["type:mediawiki-extension"]_
+_}_
+
