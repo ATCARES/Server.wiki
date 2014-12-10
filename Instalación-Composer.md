@@ -14,6 +14,8 @@ Se instalan extensiones empleando usuario _root_, se configuran las siguientes d
 _"vendor-dir":"/usr/share/mediawikifarm/vendor"_
 
 _"installer-paths": {_
+
 _"/extensions/{$name}":["type:mediawiki-extension"]_
+
 _}_
 
