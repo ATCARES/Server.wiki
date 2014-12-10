@@ -15,3 +15,5 @@ Después de haber instalado el paquete de mediawiki, encontramos la siguiente es
 * _/usr/share/mediawikifarm/_ contiene el código fuente, se accesa vía enlaces en _/var/lib/mediawiki_
 
 * _/usr/share/mediawikifarm-extensions_ contiene el código fuente, se accesa vía enlaces en _/var/lib/mediawiki/extensions_
+
+* _/usr/share/mediawikifarm/vendor_ dirección donde se instalan las extensiones empleando _composer.phar_
