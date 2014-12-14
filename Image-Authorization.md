@@ -1,0 +1,1 @@
+[Ver ayuda Mediawiki ](http://www.mediawiki.org/wiki/Manual:Image_Authorization#Apache_Step_1._Protect_Images_Directory_from_Internet_Access)
