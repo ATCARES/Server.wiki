@@ -21,5 +21,6 @@ _}_
 
 [Manual de composer](http://librosweb.es/composer/)
 
+[Sobre autoloader de composer](http://mouf-php.com/optimizing-composer-autoloader-performance)
 
 
