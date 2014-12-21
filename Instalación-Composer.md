@@ -23,4 +23,4 @@ _}_
 
 [Sobre autoloader de composer](http://mouf-php.com/optimizing-composer-autoloader-performance)
 
-
+[Sobre composer.json, composer.lock y autoloader](http://www.developed.be/2014/08/29/composer-dump-autoload-laravel/)
