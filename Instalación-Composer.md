@@ -19,3 +19,7 @@ _"/extensions/{$name}":["type:mediawiki-extension"]_
 
 _}_
 
+[Manual de composer](http://librosweb.es/composer/)
+
+
+
